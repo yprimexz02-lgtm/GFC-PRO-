@@ -11,6 +11,84 @@
 
 ---
 
+## ⚠️ AVISO IMPORTANTE - RISCO DE BANIMENTO
+
+**ATENÇÃO:** O uso de sistemas de automação (AutoPilot) para aceitar/recusar corridas automaticamente **VIOLA os Termos de Serviço da Uber e 99** e pode resultar em:
+
+- ❌ **Banimento permanente da conta**
+- ❌ **Perda de acesso à plataforma**
+- ❌ **Impossibilidade de criar nova conta**
+- ❌ **Perda de ganhos não sacados**
+
+### 🧪 Testes Comprovaram
+
+Testes realizados confirmaram que o uso de automação é detectado pelas plataformas e resulta em banimento de conta. Os aplicativos Uber e 99 possuem sistemas de detecção que identificam:
+
+- Padrões de aceitação/recusa muito rápidos
+- Comportamento não-humano
+- Uso de ferramentas de automação
+- Interação programática com o app
+
+### ✅ Uso Seguro e Recomendado
+
+Este projeto é um **SIMULADOR EDUCACIONAL** e deve ser usado apenas para:
+
+- ✅ **Calculadora de Ofertas** - Análise manual de rentabilidade (SEGURO)
+- ✅ **Dashboard Financeiro** - Controle de ganhos e despesas (SEGURO)
+- ✅ **Gestão de Metas** - Planejamento financeiro (SEGURO)
+- ❌ **AutoPilot** - Automação de corridas (RISCO DE BANIMENTO - NÃO USE)
+
+### 📚 Finalidade do Projeto
+
+O **AutoPilot** foi desenvolvido apenas para fins de:
+- Demonstração técnica de integração
+- Estudo de caso de automação
+- Portfólio de desenvolvimento
+- Aprendizado de tecnologias
+
+**NÃO recomendamos o uso em produção com contas reais.**
+
+---
+
+## ⚠️ AVISO IMPORTANTE - RISCO DE BANIMENTO
+
+**ATENÇÃO:** O uso de sistemas de automação (AutoPilot) para aceitar/recusar corridas automaticamente **VIOLA os Termos de Serviço da Uber e 99** e pode resultar em:
+
+- ❌ **Banimento permanente da conta**
+- ❌ **Perda de acesso à plataforma**
+- ❌ **Impossibilidade de criar nova conta**
+- ❌ **Perda de ganhos não sacados**
+
+### 🧪 Testes Comprovaram
+
+Testes realizados confirmaram que o uso de automação é detectado pelas plataformas e resulta em banimento de conta. Os aplicativos Uber e 99 possuem sistemas de detecção que identificam:
+
+- Padrões de aceitação/recusa muito rápidos
+- Comportamento não-humano
+- Uso de ferramentas de automação
+- Interação programática com o app
+
+### ✅ Uso Seguro e Recomendado
+
+Este projeto é um **SIMULADOR EDUCACIONAL** e deve ser usado apenas para:
+
+- ✅ **Calculadora de Ofertas** - Análise manual de rentabilidade (SEGURO)
+- ✅ **Dashboard Financeiro** - Controle de ganhos e despesas (SEGURO)
+- ✅ **Gestão de Metas** - Planejamento financeiro (SEGURO)
+- ❌ **AutoPilot** - Automação de corridas (RISCO DE BANIMENTO - NÃO USE)
+
+### 📚 Finalidade do Projeto
+
+O **AutoPilot** foi desenvolvido apenas para fins de:
+- Demonstração técnica de integração
+- Estudo de caso de automação
+- Portfólio de desenvolvimento
+- Aprendizado de tecnologias
+
+**NÃO recomendamos o uso em produção com contas reais.**
+
+---
+
 ## 📋 Sobre o Projeto
 
 **GFC Pro Driver** é uma plataforma SaaS completa desenvolvida para motoristas de aplicativo (Uber e 99) que oferece automação inteligente, análise financeira e ferramentas de otimização de ganhos.
