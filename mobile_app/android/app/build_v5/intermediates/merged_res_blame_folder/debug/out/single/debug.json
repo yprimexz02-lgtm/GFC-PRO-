@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-xhdpi_splashscreen_image.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable-xhdpi/splashscreen_image.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-mdpi_assets_icon.png.flat",
+        "source": "com.gfcpro.driver.app-res-27:/drawable-mdpi/assets_icon.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable_splashscreen.xml.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable/splashscreen.xml"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/xml_accessibility_service_config.xml.flat",
+        "source": "com.gfcpro.driver.app-main-34:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-xxhdpi_splashscreen_image.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable-xxhdpi/splashscreen_image.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-hdpi_splashscreen_image.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable-hdpi/splashscreen_image.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-mdpi_splashscreen_image.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable-mdpi/splashscreen_image.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gfcpro.driver.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-xxxhdpi_splashscreen_image.png.flat",
+        "source": "com.gfcpro.driver.app-main-34:/drawable-xxxhdpi/splashscreen_image.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-mdpi_assets_favicon.png.flat",
+        "source": "com.gfcpro.driver.app-res-27:/drawable-mdpi/assets_favicon.png"
+    },
+    {
+        "merged": "com.gfcpro.driver.app-merged_res-32:/drawable-mdpi_assets_adaptiveicon.png.flat",
+        "source": "com.gfcpro.driver.app-res-27:/drawable-mdpi/assets_adaptiveicon.png"
+    }
+]

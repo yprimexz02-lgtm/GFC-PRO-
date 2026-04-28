@@ -1,0 +1,258 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.gfcpro.driver"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:10:3-75
+11-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:10:20-73
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:2:3-78
+12-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:2:20-76
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:3:3-76
+13-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:3:20-74
+14    <uses-permission android:name="android.permission.BIND_ACCESSIBILITY_SERVICE" />
+14-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:4:3-82
+14-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:4:20-80
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:5:3-74
+15-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:5:20-72
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:6:3-64
+16-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:6:20-62
+17    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+17-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:7:3-77
+17-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:7:20-75
+18    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+18-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:8:3-68
+18-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:8:20-66
+19    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+19-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:9:3-92
+19-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:9:20-90
+20    <uses-permission android:name="android.permission.VIBRATE" />
+20-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:11:3-63
+20-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:11:20-61
+21    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+21-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:12:3-78
+21-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:12:20-76
+22
+23    <queries>
+23-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:13:3-19:13
+24        <intent>
+24-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:14:5-18:14
+25            <action android:name="android.intent.action.VIEW" />
+25-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:15:7-58
+25-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:15:15-56
+26
+27            <category android:name="android.intent.category.BROWSABLE" />
+27-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:16:7-67
+27-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:16:17-65
+28
+29            <data android:scheme="https" />
+29-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:17:7-37
+29-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:17:13-35
+30        </intent>
+31        <!-- Query open documents -->
+32        <intent>
+32-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:15:9-17:18
+33            <action android:name="android.intent.action.OPEN_DOCUMENT_TREE" />
+33-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:16:13-79
+33-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:16:21-76
+34        </intent>
+35    </queries>
+36
+37    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+37-->[com.facebook.flipper:flipper:0.201.0] C:\Users\1\.gradle\caches\transforms-4\f24a2ee92d1e41f9b10f0db35a653ed2\transformed\jetified-flipper-0.201.0\AndroidManifest.xml:14:5-76
+37-->[com.facebook.flipper:flipper:0.201.0] C:\Users\1\.gradle\caches\transforms-4\f24a2ee92d1e41f9b10f0db35a653ed2\transformed\jetified-flipper-0.201.0\AndroidManifest.xml:14:22-73
+38
+39    <permission
+39-->[androidx.core:core:1.12.0] C:\Users\1\.gradle\caches\transforms-4\59b8f309094eb4bd8909f180d72996f3\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+40        android:name="com.gfcpro.driver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+40-->[androidx.core:core:1.12.0] C:\Users\1\.gradle\caches\transforms-4\59b8f309094eb4bd8909f180d72996f3\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+41        android:protectionLevel="signature" />
+41-->[androidx.core:core:1.12.0] C:\Users\1\.gradle\caches\transforms-4\59b8f309094eb4bd8909f180d72996f3\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+42
+43    <uses-permission android:name="com.gfcpro.driver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+43-->[androidx.core:core:1.12.0] C:\Users\1\.gradle\caches\transforms-4\59b8f309094eb4bd8909f180d72996f3\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+43-->[androidx.core:core:1.12.0] C:\Users\1\.gradle\caches\transforms-4\59b8f309094eb4bd8909f180d72996f3\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+44
+45    <application
+45-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:3-51:19
+46        android:name="com.gfcpro.driver.MainApplication"
+46-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:16-47
+47        android:allowBackup="true"
+47-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:162-188
+48        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+48-->[androidx.core:core:1.12.0] C:\Users\1\.gradle\caches\transforms-4\59b8f309094eb4bd8909f180d72996f3\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+49        android:debuggable="true"
+50        android:extractNativeLibs="false"
+51        android:icon="@mipmap/ic_launcher"
+51-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:81-115
+52        android:label="@string/app_name"
+52-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:48-80
+53        android:roundIcon="@mipmap/ic_launcher_round"
+53-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:116-161
+54        android:theme="@style/AppTheme"
+54-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:20:189-220
+55        android:usesCleartextTraffic="true" >
+55-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\debug\AndroidManifest.xml:6:18-53
+56        <meta-data
+56-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:21:5-83
+57            android:name="expo.modules.updates.ENABLED"
+57-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:21:16-59
+58            android:value="false" />
+58-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:21:60-81
+59        <meta-data
+59-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:22:5-93
+60            android:name="expo.modules.updates.EXPO_SDK_VERSION"
+60-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:22:16-68
+61            android:value="50.0.0" />
+61-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:22:69-91
+62        <meta-data
+62-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:23:5-105
+63            android:name="expo.modules.updates.EXPO_UPDATES_CHECK_ON_LAUNCH"
+63-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:23:16-80
+64            android:value="ALWAYS" />
+64-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:23:81-103
+65        <meta-data
+65-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:24:5-99
+66            android:name="expo.modules.updates.EXPO_UPDATES_LAUNCH_WAIT_MS"
+66-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:24:16-79
+67            android:value="0" />
+67-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:24:80-97
+68
+69        <activity
+69-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:5-36:16
+70            android:name="com.gfcpro.driver.MainActivity"
+70-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:15-43
+71            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|uiMode"
+71-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:44-134
+72            android:exported="true"
+72-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:256-279
+73            android:launchMode="singleTask"
+73-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:135-166
+74            android:screenOrientation="portrait"
+74-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:280-316
+75            android:theme="@style/Theme.App.SplashScreen"
+75-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:210-255
+76            android:windowSoftInputMode="adjustResize" >
+76-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:25:167-209
+77            <intent-filter>
+77-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:26:7-29:23
+78                <action android:name="android.intent.action.MAIN" />
+78-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:27:9-60
+78-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:27:17-58
+79
+80                <category android:name="android.intent.category.LAUNCHER" />
+80-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:28:9-68
+80-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:28:19-66
+81            </intent-filter>
+82            <intent-filter>
+82-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:30:7-35:23
+83                <action android:name="android.intent.action.VIEW" />
+83-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:15:7-58
+83-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:15:15-56
+84
+85                <category android:name="android.intent.category.DEFAULT" />
+85-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:32:9-67
+85-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:32:19-65
+86                <category android:name="android.intent.category.BROWSABLE" />
+86-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:16:7-67
+86-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:16:17-65
+87
+88                <data android:scheme="com.gfcpro.driver" />
+88-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:17:7-37
+88-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:17:13-35
+89            </intent-filter>
+90        </activity>
+91        <activity
+91-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:37:5-106
+92            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+92-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:37:15-79
+93            android:exported="false" />
+93-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:37:80-104
+94
+95        <service
+95-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:39:9-49:19
+96            android:name="com.gfcpro.driver.AutoPilotService"
+96-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:40:13-45
+97            android:exported="true"
+97-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:42:13-36
+98            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+98-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:41:13-79
+99            <intent-filter>
+99-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:43:13-45:29
+100                <action android:name="android.accessibilityservice.AccessibilityService" />
+100-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:44:17-92
+100-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:44:25-89
+101            </intent-filter>
+102
+103            <meta-data
+103-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:46:13-48:72
+104                android:name="android.accessibilityservice"
+104-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:47:17-60
+105                android:resource="@xml/accessibility_service_config" />
+105-->C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\android\app\src\main\AndroidManifest.xml:48:17-69
+106        </service>
+107
+108        <provider
+108-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:21:9-30:20
+109            android:name="expo.modules.filesystem.FileSystemFileProvider"
+109-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:22:13-74
+110            android:authorities="com.gfcpro.driver.FileSystemFileProvider"
+110-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:23:13-74
+111            android:exported="false"
+111-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:24:13-37
+112            android:grantUriPermissions="true" >
+112-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:25:13-47
+113            <meta-data
+113-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:27:13-29:70
+114                android:name="android.support.FILE_PROVIDER_PATHS"
+114-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:28:17-67
+115                android:resource="@xml/file_system_provider_paths" />
+115-->[:expo-file-system] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-file-system\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:29:17-67
+116        </provider>
+117
+118        <meta-data
+118-->[:expo-modules-core] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-modules-core\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:9:9-11:89
+119            android:name="org.unimodules.core.AppLoader#react-native-headless"
+119-->[:expo-modules-core] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-modules-core\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:10:13-79
+120            android:value="expo.modules.adapters.react.apploader.RNHeadlessAppLoader" />
+120-->[:expo-modules-core] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-modules-core\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:11:13-86
+121        <meta-data
+121-->[:expo-modules-core] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-modules-core\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:12:9-15:45
+122            android:name="com.facebook.soloader.enabled"
+122-->[:expo-modules-core] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-modules-core\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:13:13-57
+123            android:value="true" />
+123-->[:expo-modules-core] C:\Users\1\OneDrive\Desktop\gfc-pro-driver-saas-simulator\mobile_app\node_modules\expo-modules-core\android\build_v4\intermediates\merged_manifest\debug\AndroidManifest.xml:14:13-33
+124
+125        <provider
+125-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+126            android:name="androidx.startup.InitializationProvider"
+126-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+127            android:authorities="com.gfcpro.driver.androidx-startup"
+127-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+128            android:exported="false" >
+128-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+129            <meta-data
+129-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+130                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+130-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+131                android:value="androidx.startup" />
+131-->[androidx.emoji2:emoji2:1.2.0] C:\Users\1\.gradle\caches\transforms-4\9404e86ab6aeda6fa5e2714280b4b300\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+132            <meta-data
+132-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1\.gradle\caches\transforms-4\43d16f9731f462e38d7784e8640f9bc0\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+133                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+133-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1\.gradle\caches\transforms-4\43d16f9731f462e38d7784e8640f9bc0\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+134                android:value="androidx.startup" />
+134-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\1\.gradle\caches\transforms-4\43d16f9731f462e38d7784e8640f9bc0\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+135        </provider>
+136    </application>
+137
+138</manifest>

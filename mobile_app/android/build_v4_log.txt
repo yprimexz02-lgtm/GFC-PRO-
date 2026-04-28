@@ -1,0 +1,88 @@
+> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-constants[0m (15.4.6)
+  - [32mexpo-file-system[0m (16.0.9)
+  - [32mexpo-font[0m (11.10.3)
+  - [32mexpo-keep-awake[0m (12.8.2)
+  - [32mexpo-modules-core[0m (1.11.14)
+  - [32mexpo-modules-core$android-annotation[0m (1.11.14)
+  - [32mexpo-modules-core$android-annotation-processor[0m (1.11.14)
+
+
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :expo-modules-core$android-annotation:compileKotlin UP-TO-DATE
+> Task :expo-modules-core$android-annotation:compileJava NO-SOURCE
+> Task :expo-modules-core$android-annotation:processResources NO-SOURCE
+> Task :expo-modules-core$android-annotation:classes UP-TO-DATE
+> Task :expo-modules-core$android-annotation:jar UP-TO-DATE
+> Task :expo-modules-core$android-annotation:inspectClassesForKotlinIC UP-TO-DATE
+> Task :expo-modules-core$android-annotation-processor:compileKotlin UP-TO-DATE
+> Task :expo-modules-core$android-annotation-processor:compileJava NO-SOURCE
+> Task :expo-modules-core$android-annotation-processor:processResources UP-TO-DATE
+> Task :expo-modules-core$android-annotation-processor:classes UP-TO-DATE
+> Task :expo-modules-core$android-annotation-processor:jar UP-TO-DATE
+> Task :expo-modules-core$android-annotation-processor:inspectClassesForKotlinIC UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :expo:generateExpoModulesPackageList UP-TO-DATE
+> Task :expo:preBuild UP-TO-DATE
+> Task :expo:preDebugBuild UP-TO-DATE
+> Task :expo:writeDebugAarMetadata UP-TO-DATE
+> Task :expo-constants:createExpoConfig UP-TO-DATE
+> Task :expo-constants:preBuild UP-TO-DATE
+> Task :expo-constants:preDebugBuild UP-TO-DATE
+> Task :expo-constants:writeDebugAarMetadata UP-TO-DATE
+> Task :expo-file-system:preBuild UP-TO-DATE
+> Task :expo-file-system:preDebugBuild UP-TO-DATE
+> Task :expo-file-system:writeDebugAarMetadata UP-TO-DATE
+> Task :expo-font:preBuild UP-TO-DATE
+> Task :expo-font:preDebugBuild UP-TO-DATE
+> Task :expo-font:writeDebugAarMetadata UP-TO-DATE
+> Task :expo-keep-awake:preBuild UP-TO-DATE
+> Task :expo-keep-awake:preDebugBuild UP-TO-DATE
+> Task :expo-keep-awake:writeDebugAarMetadata UP-TO-DATE
+> Task :expo-modules-core:preBuild UP-TO-DATE
+> Task :expo-modules-core:preDebugBuild UP-TO-DATE
+> Task :expo-modules-core:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-community_slider:preBuild UP-TO-DATE
+> Task :react-native-community_slider:preDebugBuild UP-TO-DATE
+> Task :react-native-community_slider:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-svg:preBuild UP-TO-DATE
+> Task :react-native-svg:preDebugBuild UP-TO-DATE
+> Task :react-native-svg:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkDebugAarMetadata'.
+> Multiple build operations failed.
+      java.io.IOException: Cannot snapshot C:\Users\1\.gradle\caches\transforms-4\a91c2a224b0b43765d6f3ab3a1d96024\transformed\jetified-react-android-0.73.6-debug\prefab\modules\folly_runtime\libs\android.arm64-v8a\libfolly_runtime.so: not a regular file
+      java.io.IOException: Cannot snapshot C:\Users\1\.gradle\caches\transforms-4\3a0d3bb9afe2e627581845eec7fa1e15\transformed\jetified-fbjni-0.5.1\prefab\modules\fbjni\libs\android.arm64-v8a\libfbjni.so: not a regular file
+   > java.io.IOException: Cannot snapshot C:\Users\1\.gradle\caches\transforms-4\a91c2a224b0b43765d6f3ab3a1d96024\transformed\jetified-react-android-0.73.6-debug\prefab\modules\folly_runtime\libs\android.arm64-v8a\libfolly_runtime.so: not a regular file
+   > java.io.IOException: Cannot snapshot C:\Users\1\.gradle\caches\transforms-4\3a0d3bb9afe2e627581845eec7fa1e15\transformed\jetified-fbjni-0.5.1\prefab\modules\fbjni\libs\android.arm64-v8a\libfbjni.so: not a regular file
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1m 14s
+26 actionable tasks: 2 executed, 24 up-to-date
